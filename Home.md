@@ -1,11 +1,11 @@
-# Visual Thinking | Release Candidate v2
+# Visual Thinking | Release Candidate v2 🚀
 
-- [Analyseren]()
+- [🔦 Analyseren]()
 
-- [Ontwerpen]()
+- [🖍️ Ontwerpen]()
 
-- [Bouwen]()
+- [🛠️ Bouwen]()
 
-- [Integreren]()
+- [🌐 Integreren]()
 
-- [Testen]()
+- [💻 Testen]()
