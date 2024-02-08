@@ -56,3 +56,12 @@ V2 |
 
 > <img width="1000" alt="Scherm­afbeelding 2024-02-08 om 11 19 17" src="https://github.com/iBadr49/visual-thinking/assets/112857932/8e542215-f3a3-42f8-b07f-a91aeee040fa">
 
+## Artikelen 
+
+V1 | Zie hieronder alle error's voor de Artikelen pagina.
+
+> <img width="1000" alt="Scherm­afbeelding 2024-02-08 om 12 49 31" src="https://github.com/iBadr49/visual-thinking/assets/112857932/85e72b8b-57b7-4d3b-b2fc-5c0369e7a7b5">
+
+
+V2 |
+
