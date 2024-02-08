@@ -8,9 +8,9 @@ Zie hieronder voorbeeld van de error's die ik heb ge-identificeerd.
 > <img width="1000" alt="Scherm­afbeelding 2024-02-08 om 10 05 32" src="https://github.com/iBadr49/visual-thinking/assets/112857932/7ce88716-0079-4ed2-8c21-71a8edc534e5">
 
 
-Hieronder ga ik alleen de V2 van de code laten zien voor elke pagina die ik heb ge-checkt, je kan de V1 terug vinden in de agency release candidate zien om deze code met de andere te vergelijken.
-
 ***
+
+> Hieronder zal ik proberen alle fouten op elke pagina op te lossen door de HTML-code opnieuw te structureren volgens de juiste normen, oftewel het corrigeren van de validatorfouten.
 
 ## Homepagina
 
@@ -54,7 +54,6 @@ V1 | Zie hieronder alle error's voor de Kennisclips pagina.
 
 V2 |
 
-> <img width="1000" alt="Scherm­afbeelding 2024-02-08 om 11 19 17" src="https://github.com/iBadr49/visual-thinking/assets/112857932/8e542215-f3a3-42f8-b07f-a91aeee040fa">
 
 ## Artikelen 
 
