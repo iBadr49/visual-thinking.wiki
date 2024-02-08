@@ -18,9 +18,7 @@ V1 | Zie hieronder alle error's voor de homepagina
 
 > <img width="1000" alt="Scherm­afbeelding 2024-02-08 om 10 08 26" src="https://github.com/iBadr49/visual-thinking/assets/112857932/0b8c4403-e1fb-4873-9bef-0ec4d377f246">
 
-V2 | Alle Error's zijn gefixt ..
-
-> <img width="1000" alt="Scherm­afbeelding 2024-02-08 om 10 09 34" src="https://github.com/iBadr49/visual-thinking/assets/112857932/c18a126c-fd71-4886-800c-adcfa2b18981">
+V2 |
 
 ## Tekenmethodes pagina
 
@@ -28,9 +26,7 @@ V1 | Zie hieronder alle error's voor de tekenmethodes pagina.
 
 > <img width="1000" alt="Scherm­afbeelding 2024-02-08 om 10 20 15" src="https://github.com/iBadr49/visual-thinking/assets/112857932/87ce0c9e-72e4-43d0-bf42-df6e222d9daf">
 
-V2 | Ik heb alle error's gefixt ,,
-
-> <img width="1000" alt="Scherm­afbeelding 2024-02-08 om 10 21 14" src="https://github.com/iBadr49/visual-thinking/assets/112857932/8da50971-da91-46e6-9a6a-344171cb5dda">
+V2 | 
 
 ## Over pagina
 
@@ -38,9 +34,7 @@ V1 | Zie hieronder alle error's voor de Over pagina.
 
 > <img width="1000" alt="Scherm­afbeelding 2024-02-08 om 10 24 00" src="https://github.com/iBadr49/visual-thinking/assets/112857932/3b9188b0-62b6-4073-8403-c4d592bb6c52">
 
-V2 | Ik heb alle error's gefixt ..
-
-> <img width="1000" alt="Scherm­afbeelding 2024-02-08 om 10 39 18" src="https://github.com/iBadr49/visual-thinking/assets/112857932/5998ac60-1586-4554-9bb2-0d66a2e9b74b">
+V2 | 
 
 
 ## Minicursussen pagina
@@ -50,7 +44,15 @@ V1 | Zie hieronder alle error's voor de Over pagina.
 > <img width="1000" alt="Scherm­afbeelding 2024-02-08 om 11 16 29" src="https://github.com/iBadr49/visual-thinking/assets/112857932/8e15f4ba-6639-47d5-91b9-659f52ba8b1e">
 
 
-V2 | Ik heb de error's gefixt ..
+V2 | 
 
-> <img width="1000" alt="Scherm­afbeelding 2024-02-08 om 11 07 31" src="https://github.com/iBadr49/visual-thinking/assets/112857932/856fe6aa-523c-47c7-9441-cbb4bbf5acfe">
+## Kennisclips pagina
+
+V1 | Zie hieronder alle error's voor de Kennisclips pagina.
+
+> <img width="1000" alt="Scherm­afbeelding 2024-02-08 om 11 21 46" src="https://github.com/iBadr49/visual-thinking/assets/112857932/4c2584d3-94df-4223-a586-106c7d04d6b4">
+
+V2 |
+
+> <img width="1000" alt="Scherm­afbeelding 2024-02-08 om 11 19 17" src="https://github.com/iBadr49/visual-thinking/assets/112857932/8e542215-f3a3-42f8-b07f-a91aeee040fa">
 
