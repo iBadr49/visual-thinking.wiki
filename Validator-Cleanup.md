@@ -1,5 +1,5 @@
-# HTML -Cleanup
-## Week 1
+# Week 1
+##  HTML -Cleanup
 
 Ik heb met behulp van een HTML-validator snel fouten in mijn code kunnen identificeren. Hierdoor kon ik direct naar de code gaan en deze aanpassen naar de juiste HTML-structuur.
 
@@ -22,3 +22,4 @@ V2
 
 > <img width="1000" alt="Scherm­afbeelding 2024-02-08 om 10 09 34" src="https://github.com/iBadr49/visual-thinking/assets/112857932/c18a126c-fd71-4886-800c-adcfa2b18981">
 
+## Tekenmethodes
