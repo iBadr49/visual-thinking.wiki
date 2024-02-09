@@ -9,3 +9,10 @@
 - [🌐 Integreren]()
 
 - [💻 Testen]()
+
+
+***
+
+- [A11y]()
+
+- [HTML -Validator]()
