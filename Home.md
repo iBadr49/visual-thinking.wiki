@@ -15,4 +15,4 @@
 
 - [A11y]()
 
-- [HTML -Validator]()
+- [Validator Cleanup]()
