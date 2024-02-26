@@ -1,19 +1,19 @@
 # Visual Thinking | Release Candidate v2 🚀
 
-- [🔦 Analyseren]()
+- [🔦 Analyseren](https://github.com/iBadr49/visual-thinking/wiki/1.-Analyseren)
 
-- [🖍️ Ontwerpen]()
+- [🖍️ Ontwerpen](https://github.com/iBadr49/visual-thinking/wiki/2.-Ontwerpen)
 
-- [🛠️ Bouwen]()
+- [🛠️ Bouwen](https://github.com/iBadr49/visual-thinking/wiki/3.-Bouwen)
 
-- [🌐 Integreren]()
+- [🌐 Integreren](https://github.com/iBadr49/visual-thinking/wiki/4.-Integreren)
 
-- [💻 Testen]()
+- [💻 Testen](https://github.com/iBadr49/visual-thinking/wiki/5.-Testen)
 
 
 ***
 
-- [A11y]()
+- [A11y](https://github.com/iBadr49/visual-thinking/wiki/A11y)
 
 - [Standups](https://github.com/iBadr49/visual-thinking/wiki/Standups)
 
