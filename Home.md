@@ -15,4 +15,6 @@
 
 - [A11y]()
 
+- [Standups](https://github.com/iBadr49/visual-thinking/wiki/Standups)
+
 - [Validator Cleanup]()
