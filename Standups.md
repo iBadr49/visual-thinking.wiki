@@ -19,3 +19,5 @@ De website is live, ik heb alle html errors gefixt, ik heb een planning gemaakt,
 Deze week ben ik bezig met de tekenmethodes > detailpagina, deze pagina is verdeeld in 3 aparte pagina's die niet responsive waren en ook niet consistent qua styling, ik had in week 2 al een nieuwe design van gemaakt, dat ga ik en wil ik deze week implementeren. 
 
 Ik ga ook de wiki bijhouden en documenteren wat ik de afgelopen weken heb gedaan.
+
+# Week 5
