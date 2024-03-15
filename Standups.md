@@ -21,3 +21,6 @@ Deze week ben ik bezig met de tekenmethodes > detailpagina, deze pagina is verde
 Ik ga ook de wiki bijhouden en documenteren wat ik de afgelopen weken heb gedaan.
 
 # Week 5
+
+# Week 6
+Deze week ga ik de homepg, minicursussen opnieuw bouwen om de html een betere structuur kan geven, ik heb ook ..
