@@ -17,4 +17,6 @@
 
 - [Standups](https://github.com/iBadr49/visual-thinking/wiki/Standups)
 
-- [Validator Cleanup]()
+- [Validator Cleanup](https://github.com/iBadr49/visual-thinking/wiki/Validator-Cleanup)
+
+- [Code & design review](https://github.com/iBadr49/visual-thinking/wiki/Code-&-design-review)
