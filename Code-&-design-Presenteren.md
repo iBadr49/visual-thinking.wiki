@@ -1,0 +1,3 @@
+# Week 1
+
+Ik heb vandaag aan de docenten en studie genoten gepresenteerd wat ik tot nu heb gemaakt, dat was de analyse, ontwerp en test fase ik liet zien dat ik de opdracht goed begrijp in de analysefase en ik heb mijn projectboard en de gemaakte issue's ook laten zien waar ik wat feedback op heb gekregen hoe ik deze beter kan opzetten en dat ga ik ook doen, heb de design laten zien van mijn nieuwe footer, aangezien de vorige footer niet responsive is en ook niet goed gestyled was. 
