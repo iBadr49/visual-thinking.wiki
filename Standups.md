@@ -22,5 +22,18 @@ Ik ga ook de wiki bijhouden en documenteren wat ik de afgelopen weken heb gedaan
 
 # Week 5
 
+Ik ga deze week de carousel PE bouwen voor de tekenmethodes > voorbeeld pagina waar de data opgehaald wordt van hygraph dat ga ik in een if else statement doen en een text toevoegen als er geen imgs of voorbeelden zijn, moet nog even onderzoeken hoe ik deze kan bouwen met een goede html structuur. ik wil ook wat kleine issues gaan aanpassen zoals de header nav breakpoint etc, de loading animatie verbeteren de scale en de snelheid kan beter want de animatie scale niet op de logo dats een bug die ook deze week wil fixen.
+
 # Week 6
-Deze week ga ik de homepg, minicursussen opnieuw bouwen om de html een betere structuur kan geven, ik heb ook ..
+
+Deze week ga ik de homepagina (hexagones) herbouwen met een beter html structuur.
+
+Ik ga de minicursussen data op hygraph zetten, er zijn in totaal 4 verschillende detailpagina's allemaal hebben 4 tot 6 slides van data die ik op hygraph ga zetten, ik ga ook de minicursussen overzicht (hexagones) pagina herbouwen met een beter html structuur. Ik ga een slug maken voor deze pagina en helemaal dynamisch maken.
+
+# Week 7 
+
+De homepagina en de minicursussen zijn gemaakt, ik ben nog steeds bezig met de slug blijkbaar is er een beter manier hoe ik de data kan invullen en makkelijker zou zijn om deze op te halen zoals ik wil, dus ik ga deze week opnieuw deze data te gaan invullen.
+
+Ik ga ook deze week met de styling CSS beginnen van de detailpagina's ik wil ook de slider/carousel effect gaan aanpassen en werkend krijgen.
+
+# Week 8
