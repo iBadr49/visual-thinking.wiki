@@ -10,7 +10,7 @@ Deze week heb ik een kleine gesprek/meeting gehad met mijn opdrachtgever om same
 > _Projectboard_
 
 
-## 28/03
+## 28/02
 > Feedback van OG
 
 Ik was vandaag bezig met een pagina's te gaan responsive maken de prototype te gaan namaken, ik liet de changes zien aan charley en heb ook feedback van gekregen. Blijkbaar was ook een kleine issue met het ophalen van de data dus de image's worden niet opgehaald.
