@@ -6,3 +6,15 @@ Deze week heb ik een code & design review van docenten gekregen waar ze door de 
 - Hieronder zie je mijn gemaakte notities tijdens deze code review.
 
 > <img width="600" alt="Scherm­afbeelding 2024-03-19 om 09 53 19" src="https://github.com/iBadr49/visual-thinking/assets/112857932/2812440c-72ad-437e-b7b1-303939f6404f">
+
+# Week 7
+> 21/03
+
+
+Vandaag heb ik mijn progress kunnen presenteren aan mijn medestudenten, waarbij ik het verschil heb laten zien tussen de oude en de nieuwe versie die ik heb gemaakt.
+
+Waarbij ik mijn ontwerpen die ik nog moet bouwen bv en de code die ik nog moet aanpassen en aangepast heb laten zien. Hierbij had ik ook eigenlijk feedback nodig, aangezien ik de code toch ga herschrijven en het waardevol zou zijn om input van iemand anders te krijgen. Ook heb ik feedback gevraagd op de pagina's die ik zelf heb gemaakt, en die heb ik ook ontvangen. De feedback die ik heb ontvangen is [hier](https://github.com/iBadr49/visual-thinking/issues) te vinden. 
+
+
+
+> <img src="https://github.com/iBadr49/visual-thinking/assets/112857932/83272954-9ec3-4338-805e-f95ecac5082e" width="30%"> 
