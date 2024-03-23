@@ -17,6 +17,8 @@
 
 - [Code & design review](https://github.com/iBadr49/visual-thinking/wiki/Code-&-design-review)
 
+- [Opdrachtgever meetings](https://github.com/iBadr49/visual-thinking/wiki/Opdrachtgever-meetings)
+
 - [Presenteren](https://github.com/iBadr49/visual-thinking/wiki/Presenteren)
 
 - [Standups](https://github.com/iBadr49/visual-thinking/wiki/Standups)
