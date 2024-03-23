@@ -1,4 +1,7 @@
-# Gespreken met Charley (opdrachtgever)
+# Gespreken met Charley (OG)
+
+***
+
 ## Week 2
 > Issues -Projectboard
 
