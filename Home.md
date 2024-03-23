@@ -19,8 +19,6 @@
 
 - [Opdrachtgever meetings](https://github.com/iBadr49/visual-thinking/wiki/Opdrachtgever-meetings)
 
-- [Presenteren](https://github.com/iBadr49/visual-thinking/wiki/Presenteren)
-
 - [Standups](https://github.com/iBadr49/visual-thinking/wiki/Standups)
 
 - [Validator Cleanup](https://github.com/iBadr49/visual-thinking/wiki/Validator-Cleanup)
