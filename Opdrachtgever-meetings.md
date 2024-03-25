@@ -5,7 +5,7 @@
 ## Week 2
 > Issues -Projectboard
 
-Deze week heb ik een kleine gesprek/meeting gehad met mijn opdrachtgever om samen het projectbord door te nemen. We hebben alle bestaande issues besproken, zodat ik een beter begrip krijg van de gemaakte issues en de bedoeling ervan. We hebben enkele issues verwijderd en nieuwe aangemaakt. Ik heb Charley laten zien hoe ze zelf issues kan aanmaken en mij kan toewijzen, zodat ik meldingen ontvang van de aangemaakte issues. Hieronder zie je hoe het projectbord er tot nu toe uitziet.
+Deze week heb ik een kleine gesprek/meeting gehad met mijn opdrachtgever om samen het projectbord door te nemen, omdat ik paar issues onduidelijk vond en daarom had ik ook met de og gesproken voor meer duidelijkheid. We hebben alle bestaande issues besproken, zodat ik een beter begrip krijg van de gemaakte issues en de bedoeling ervan. We hebben enkele issues verwijderd en nieuwe aangemaakt. Ik heb Charley laten zien hoe ze zelf issues kan aanmaken en mij kan toewijzen, zodat ik meldingen ontvang van de aangemaakte issues. Hieronder zie je hoe het projectbord er tot nu toe uitziet. 
 
 
 > <img width="1500" alt="Scherm­afbeelding 2024-02-26 om 09 50 06" src="https://github.com/iBadr49/visual-thinking/assets/112857932/e8b1ad29-bb77-4d18-b607-4d881dc38a14">
