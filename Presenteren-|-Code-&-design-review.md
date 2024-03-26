@@ -3,7 +3,7 @@
 Ik heb deze week mijn werk gepresenteerd hier heb ik mijn analyse, testfase van de website gepresenteerd waar ik duidelijk heb verteld wat ik de eerst 5dagen heb kunnen maken, ik heb de analyse en de testfase van mijn project laten zien waar ik de gehele website heb getest op (Contrast, responsive, performance, accessibility, validator -Check etc) en ik heb ook mijn planning kunnen laten zien (Projectboard) waar ik ook feedback op heb gekregen en die ik de aankomende dagen zal aanpassen.
 
 
-Ik heb ook mijn ontwerp keuzes voor de footer kunnen presenteren, waarbij ik een ander ontwerp heb gekozen vanwege het gebrek aan responsiviteit en het ontbreken van een goede gebruikerservaring voor de eindgebruiker. Mijn studie genoten en docenten vonden de nieuwe ontwerp veel beter dan de huidige wat ook aangeeft dat ik mijn ontwerp onderbouwing goed heb gepresenteerd. Hier linkje naar mijn ontwerp.
+Ik heb ook mijn ontwerp keuzes voor de footer kunnen presenteren, waarbij ik een ander ontwerp heb gekozen vanwege het gebrek aan responsiviteit en het ontbreken van een goede gebruikerservaring voor de eindgebruiker. Mijn studie genoten en docenten vonden de nieuwe ontwerp veel beter dan de huidige wat ook aangeeft dat ik mijn ontwerp onderbouwing goed heb gepresenteerd. [Hier](https://github.com/iBadr49/visual-thinking/wiki/2.-Ontwerpen#week-1) linkje naar mijn ontwerp.
 
 # Week 3
 ## Code review
