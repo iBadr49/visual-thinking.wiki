@@ -15,7 +15,7 @@
 
 - [A11y](https://github.com/iBadr49/visual-thinking/wiki/A11y)
 
-- [Code & design review](https://github.com/iBadr49/visual-thinking/wiki/Code-&-design-review)
+- [Presenteren | Code & design review](https://github.com/iBadr49/visual-thinking/wiki/Presenteren-%7C-Code-&-design-review)
 
 - [Opdrachtgever meetings](https://github.com/iBadr49/visual-thinking/wiki/Opdrachtgever-meetings)
 
