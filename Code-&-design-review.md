@@ -13,8 +13,9 @@ Deze week heb ik een code & design review van docenten gekregen waar ze door de 
 
 Vandaag heb ik mijn progress kunnen presenteren aan mijn medestudenten, waarbij ik het verschil heb laten zien tussen de oude en de nieuwe versie die ik heb gemaakt.
 
-Waarbij ik mijn ontwerpen die ik nog moet bouwen bv en de code die ik nog moet aanpassen en aangepast heb laten zien. Hierbij had ik ook eigenlijk feedback nodig, aangezien ik de code toch ga herschrijven en het waardevol zou zijn om input van iemand anders te krijgen. Ook heb ik feedback gevraagd op de pagina's die ik zelf heb gemaakt, en die heb ik ook ontvangen. De feedback die ik heb ontvangen is [hier](https://github.com/iBadr49/visual-thinking/issues) te vinden. 
+Waarbij ik mijn ontwerpen die ik nog moet bouwen bv en de code die ik nog moet aanpassen en aangepast heb laten zien. Ik heb duidelijk tijdens mijn presentatie gepresenteerd en gezegd waarom ik bv de carrousel opnieuw heb gemaakt en waarom ik zo'n een design heb gekozen (makkelijk responsive te maken, wens van opdrachtgever, consistentie etc), ik heb dus alles wat ik heb gemaakt gepresenteerd en ook feedback heb gevraagd en dat heb ik ook gekregen.
 
+ De feedback die ik heb ontvangen is [hier](https://github.com/iBadr49/visual-thinking/issues) te vinden. 
 
 
 > <img src="https://github.com/iBadr49/visual-thinking/assets/112857932/83272954-9ec3-4338-805e-f95ecac5082e" width="30%"> 
