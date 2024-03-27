@@ -3,7 +3,7 @@
 - Hoe ver ben ik?
 - Wat ga ik deze week doen?
 - Verwacht ik obstakels, en kan het iemand daarbij helpen?
-- Hoe gaan ik verder?
+- Hoe ga ik verder?
 
 # Week 1
 
