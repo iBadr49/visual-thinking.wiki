@@ -2,7 +2,7 @@
 
 ***
 
-## Week 2
+## 09/02
 > Issues -Projectboard
 
 Deze week heb ik een kleine gesprek/meeting gehad met mijn opdrachtgever om samen het projectbord door te nemen, omdat ik paar issues onduidelijk vond en daarom had ik ook met de og gesproken voor meer duidelijkheid. We hebben alle bestaande issues besproken, zodat ik een beter begrip krijg van de gemaakte issues en de bedoeling ervan. We hebben enkele issues verwijderd en nieuwe aangemaakt. Ik heb Charley laten zien hoe ze zelf issues kan aanmaken en mij kan toewijzen, zodat ik meldingen ontvang van de aangemaakte issues. Hieronder zie je hoe het projectbord er tot nu toe uitziet. 
