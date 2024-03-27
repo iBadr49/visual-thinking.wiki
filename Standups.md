@@ -1,7 +1,7 @@
 # Structuur van de standups 
 
 - Hoe ver ben ik?
-- Wat ga ik vandaag doen?
+- Wat ga ik deze week doen?
 - Verwacht ik obstakels, en kan het iemand daarbij helpen?
 - Hoe gaan ik verder?
 
