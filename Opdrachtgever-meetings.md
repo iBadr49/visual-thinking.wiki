@@ -1,5 +1,8 @@
 # Gespreken met Charley (OG)
 
+
+Tijdens het refactoren van de Visualthinking-website heb ik voortdurend contact gehouden met mijn opdrachtgever via **Teams**. Ik heb haar altijd op de hoogte gehouden wanneer ik wijzigingen aan de website heb aangebracht en heb ook feedback gevraagd wanneer ik nieuwe elementen heb toegevoegd die niet aanwezig waren in het prototype of op de oude website. Op deze manier blijft Charley altijd up-to-date met de veranderingen. Zie hieronder paar voorbeelden;
+
 ***
 
 ## 09/02
