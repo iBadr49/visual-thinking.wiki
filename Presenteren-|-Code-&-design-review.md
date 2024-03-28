@@ -17,7 +17,6 @@ Deze week heb ik een code & design review van docenten gekregen waar ze door de 
 # Week 7
 > 21/03
 
-
 Vandaag heb ik mijn progress kunnen presenteren aan mijn medestudenten, waarbij ik het verschil heb laten zien tussen de oude en de nieuwe versie die ik heb gemaakt.
 
 Waarbij ik mijn ontwerpen die ik nog moet bouwen bv en de code die ik nog moet aanpassen en aangepast heb laten zien. Ik heb duidelijk tijdens mijn presentatie gepresenteerd en gezegd waarom ik bv de carrousel opnieuw heb gemaakt en waarom ik zo'n een design heb gekozen (makkelijk responsive te maken, wens van opdrachtgever, consistentie etc), ik heb dus alles wat ik heb gemaakt gepresenteerd en ook feedback heb gevraagd en dat heb ik ook gekregen.
