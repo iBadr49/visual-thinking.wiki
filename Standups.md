@@ -40,6 +40,6 @@ Ik ga ook deze week met de styling CSS beginnen van de detailpagina's ik wil ook
 
 Ik ben van plan veranderd en ga deze niet meer aanpassen aangezien ik wat problemen ben tegengekomen met het data gebruik en ophalen van hygraph daarom ga ik de aankomende dagen van deze week alleen documenteren en wat kleine issues sluiten en ook mijn portflow gaan invullen.
 
-# Week 8
+# Week 8 😴
 
 Deze week hebben geen standups gehouden ..
