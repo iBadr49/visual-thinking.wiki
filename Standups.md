@@ -43,3 +43,7 @@ Ik ben van plan veranderd en ga deze niet meer aanpassen aangezien ik wat proble
 # Week 8 😴
 
 Deze week hebben geen standups gehouden ..
+
+# Week 9 ⌛
+
+Ik ga deze week nog kleine dingen aan de website aanpassen bv (hover effect toevoegen etc), ik ga de footer aanpassen en wat issues sluiten en deze documenteren voor de midterm
