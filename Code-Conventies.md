@@ -1,6 +1,5 @@
 # Week 10-20
-# Code Conventies
-## Afspraken
+## Code Conventies
 
 - Gitmojis gebruiken
 - Duidelijke commits
