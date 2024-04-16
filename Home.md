@@ -45,13 +45,13 @@
 
 ## Reviews 
 
-[Code conventies]()
+[Code conventies](https://github.com/iBadr49/visual-thinking/wiki/Code-Conventies)
 
 [Presenteren | Code & design review]()
 
-[Opdrachtgever meetings]()
+[Opdrachtgever meetings](https://github.com/iBadr49/visual-thinking/wiki/Opdrachtgever-meetings#week-10-20)
 
-[Kampvuur sessie]()
+[Kampvuur sessie](https://github.com/iBadr49/visual-thinking/wiki/Kampvuur-sessie#week-10-20)
 
 ## A11y & HTML validator
 
@@ -61,4 +61,4 @@
 
 ## Standups
 
-[Standups]()
+[Standups](https://github.com/iBadr49/visual-thinking/wiki/Standups#week-10-20)
