@@ -19,7 +19,7 @@
 
 - [Kampvuur sessie](https://github.com/iBadr49/visual-thinking/wiki/Kampvuur-sessie)
 
-## A11y test
+## A11y & HTML validator
 
 - [A11y](https://github.com/iBadr49/visual-thinking/wiki/A11y)
 
@@ -54,7 +54,7 @@
 
 - [Kampvuur sessie](https://github.com/iBadr49/visual-thinking/wiki/Kampvuur-sessie)
 
-## A11y test
+## A11y & HTML validator
 
 - [A11y](https://github.com/iBadr49/visual-thinking/wiki/A11y)
 
