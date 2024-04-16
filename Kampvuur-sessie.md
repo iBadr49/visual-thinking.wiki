@@ -1,3 +1,4 @@
+# Week 1-10 
 # FDND - Agency 
 > 26/03
 
@@ -20,3 +21,5 @@ Vandaag heb ik samengezeten met de Fdnd Agency team om terug te kijken op de afg
 > <img width="350" alt="Scherm­afbeelding 2024-03-26 om 13 18 00" src="https://github.com/iBadr49/visual-thinking/assets/112857932/3f39d438-5a9a-4565-aa44-0a22d729c3c0">
 
 > _Persoonlijk_
+
+# Week 10-20
