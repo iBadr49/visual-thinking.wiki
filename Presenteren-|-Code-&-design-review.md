@@ -1,3 +1,4 @@
+# Week 1-10 
 # Week 1 
 ## Presentatie
 Ik heb deze week mijn werk gepresenteerd hier heb ik mijn analyse, testfase van de website gepresenteerd waar ik duidelijk heb verteld wat ik de eerst 5dagen heb kunnen maken, ik heb de analyse en de testfase van mijn project laten zien waar ik de gehele website heb getest op (Contrast, responsive, performance, accessibility, validator -Check etc) en ik heb ook mijn planning kunnen laten zien (Projectboard) waar ik ook feedback op heb gekregen en die ik de aankomende dagen zal aanpassen.
@@ -25,3 +26,5 @@ Waarbij ik mijn ontwerpen die ik nog moet bouwen bv en de code die ik nog moet a
 
 
 > <img src="https://github.com/iBadr49/visual-thinking/assets/112857932/83272954-9ec3-4338-805e-f95ecac5082e" width="30%"> 
+
+# Week 10-20
