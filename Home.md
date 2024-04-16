@@ -1,34 +1,33 @@
 # Visual Thinking | Release Candidate v2 🚀
 # Week 1 - 10
 
-- [🔦 Analyseren](https://github.com/iBadr49/visual-thinking/wiki/1.-Analyseren)
+[🔦 Analyseren](https://github.com/iBadr49/visual-thinking/wiki/1.-Analyseren)
 
-- [🖍️ Ontwerpen](https://github.com/iBadr49/visual-thinking/wiki/2.-Ontwerpen)
+[🖍️ Ontwerpen](https://github.com/iBadr49/visual-thinking/wiki/2.-Ontwerpen)
 
-- [🛠️ Bouwen](https://github.com/iBadr49/visual-thinking/wiki/3.-Bouwen)
+[🛠️ Bouwen](https://github.com/iBadr49/visual-thinking/wiki/3.-Bouwen)
 
-- [🌐 Integreren](https://github.com/iBadr49/visual-thinking/wiki/4.-Integreren)
+[🌐 Integreren](https://github.com/iBadr49/visual-thinking/wiki/4.-Integreren)
 
-- [💻 Testen](https://github.com/iBadr49/visual-thinking/wiki/5.-Testen)
+[💻 Testen](https://github.com/iBadr49/visual-thinking/wiki/5.-Testen)
 
 ## Reviews 
 
-- [Presenteren | Code & design review](https://github.com/iBadr49/visual-thinking/wiki/Presenteren-%7C-Code-&-design-review)
+[Presenteren | Code & design review](https://github.com/iBadr49/visual-thinking/wiki/Presenteren-%7C-Code-&-design-review)
 
-- [Opdrachtgever meetings](https://github.com/iBadr49/visual-thinking/wiki/Opdrachtgever-meetings)
+[Opdrachtgever meetings](https://github.com/iBadr49/visual-thinking/wiki/Opdrachtgever-meetings)
 
-- [Kampvuur sessie](https://github.com/iBadr49/visual-thinking/wiki/Kampvuur-sessie)
+[Kampvuur sessie](https://github.com/iBadr49/visual-thinking/wiki/Kampvuur-sessie)
 
 ## A11y & HTML validator
 
-- [A11y](https://github.com/iBadr49/visual-thinking/wiki/A11y)
+[A11y](https://github.com/iBadr49/visual-thinking/wiki/A11y)
 
-- [Validator Cleanup](https://github.com/iBadr49/visual-thinking/wiki/Validator-Cleanup)
+[Validator Cleanup](https://github.com/iBadr49/visual-thinking/wiki/Validator-Cleanup)
 
 ## Standups
 
-- [Standups](https://github.com/iBadr49/visual-thinking/wiki/Standups)
-
+[Standups](https://github.com/iBadr49/visual-thinking/wiki/Standups)
 
 ***
 
@@ -46,20 +45,20 @@
 
 ## Reviews 
 
-- [Code conventies]()
+[Code conventies]()
 
-- [Presenteren | Code & design review]()
+[Presenteren | Code & design review]()
 
-- [Opdrachtgever meetings]()
+[Opdrachtgever meetings]()
 
-- [Kampvuur sessie]()
+[Kampvuur sessie]()
 
 ## A11y & HTML validator
 
-- [A11y](https://github.com/iBadr49/visual-thinking/wiki/A11y)
+[A11y](https://github.com/iBadr49/visual-thinking/wiki/A11y)
 
-- [Validator Cleanup]()
+[Validator Cleanup]()
 
 ## Standups
 
-- [Standups]()
+[Standups]()
