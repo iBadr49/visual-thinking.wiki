@@ -1,5 +1,5 @@
 # Week 1-10 
-# FDND - Agency 
+##  FDND - Agency 
 > 26/03
 
 Vandaag heb ik samengezeten met de Fdnd Agency team om terug te kijken op de afgelopen weken en hoe we te werk zijn gegaan. We hebben elkaar tips en tops gegeven over wat er goed ging en wat elke persoon goed heeft gedaan, ook suggesties voor verbetering voor de komende weken of volgende keer. Ik heb ook mijn eigen capaciteiten en beperkingen opgeschreven en een zelfreflectie geschreven over deze sprint. 
