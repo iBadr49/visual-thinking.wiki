@@ -1,3 +1,4 @@
+# Week 1-10
 ##  HTML -Cleanup
 
 Ik heb met behulp van een HTML-validator snel fouten in mijn code kunnen identificeren. Hierdoor kon ik direct naar de code gaan en deze aanpassen naar de juiste HTML-structuur.
@@ -63,3 +64,4 @@ V1 | Zie hieronder alle error's voor de Artikelen pagina.
 
 V2 | https://github.com/fdnd-agency/visual-thinking/commit/70d65d248247fadef0e6960c522ab5b94a4f28be
 
+# Week 10-20
