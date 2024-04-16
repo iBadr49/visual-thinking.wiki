@@ -1,5 +1,5 @@
+# Week 1-10
 # Gespreken met Charley (OG)
-
 
 Tijdens het refactoren van de Visualthinking-website heb ik voortdurend contact gehouden met mijn opdrachtgever via **Teams**. Ik heb haar altijd op de hoogte gehouden wanneer ik wijzigingen aan de website heb aangebracht en heb ook feedback gevraagd wanneer ik nieuwe elementen heb toegevoegd die niet aanwezig waren in het prototype of op de oude website. Op deze manier blijft Charley altijd up-to-date met de veranderingen. Zie hieronder paar voorbeelden;
 
@@ -59,4 +59,4 @@ Ik had problemen met het maken van de slug pagina aangezien ik nog niet precies 
 
 > <img width="892" alt="Scherm­afbeelding 2024-03-23 om 12 34 56" src="https://github.com/iBadr49/visual-thinking/assets/112857932/9496736b-5c9d-493d-9447-90b0544f1758">
 
-
+# Week 10-20
