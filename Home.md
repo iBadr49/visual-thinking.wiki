@@ -35,13 +35,13 @@
 
 # Week 10 - 20
 
-[☕ Analyseren]()
+[☕ Analyseren](https://github.com/iBadr49/visual-thinking/wiki/1.-Analyseren#week-10-20)
 
-[🎨 Ontwerpen]()
+[🎨 Ontwerpen](https://github.com/iBadr49/visual-thinking/wiki/2.-Ontwerpen#week-10-20)
 
-[🤺 Bouwen]()
+[🤺 Bouwen](https://github.com/iBadr49/visual-thinking/wiki/3.-Bouwen#week-10-20)
 
-[🧪 Testen]()
+[🧪 Testen](https://github.com/iBadr49/visual-thinking/wiki/5.-Testen#week-10-20)
 
 
 ## Reviews 
