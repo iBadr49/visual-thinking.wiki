@@ -35,31 +35,31 @@
 
 # Week 10 - 20
 
-- [🔦 Analyseren](https://github.com/iBadr49/visual-thinking/wiki/1.-Analyseren)
+[☕ Analyseren]()
 
-- [🖍️ Ontwerpen](https://github.com/iBadr49/visual-thinking/wiki/2.-Ontwerpen)
+[🎨 Ontwerpen]()
 
-- [🛠️ Bouwen](https://github.com/iBadr49/visual-thinking/wiki/3.-Bouwen)
+[🤺 Bouwen]()
 
-- [🌐 Integreren](https://github.com/iBadr49/visual-thinking/wiki/4.-Integreren)
-
-- [💻 Testen](https://github.com/iBadr49/visual-thinking/wiki/5.-Testen)
+[🧪 Testen]()
 
 
 ## Reviews 
 
-- [Presenteren | Code & design review](https://github.com/iBadr49/visual-thinking/wiki/Presenteren-%7C-Code-&-design-review)
+- [Code conventies]()
 
-- [Opdrachtgever meetings](https://github.com/iBadr49/visual-thinking/wiki/Opdrachtgever-meetings)
+- [Presenteren | Code & design review]()
 
-- [Kampvuur sessie](https://github.com/iBadr49/visual-thinking/wiki/Kampvuur-sessie)
+- [Opdrachtgever meetings]()
+
+- [Kampvuur sessie]()
 
 ## A11y & HTML validator
 
 - [A11y](https://github.com/iBadr49/visual-thinking/wiki/A11y)
 
-- [Validator Cleanup](https://github.com/iBadr49/visual-thinking/wiki/Validator-Cleanup)
+- [Validator Cleanup]()
 
 ## Standups
 
-- [Standups](https://github.com/iBadr49/visual-thinking/wiki/Standups)
+- [Standups]()
