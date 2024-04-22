@@ -22,4 +22,3 @@ Vandaag heb ik samengezeten met de Fdnd Agency team om terug te kijken op de afg
 
 > _Persoonlijk_
 
-# Week 10-20
