@@ -64,4 +64,4 @@ V1 | Zie hieronder alle error's voor de Artikelen pagina.
 
 V2 | https://github.com/fdnd-agency/visual-thinking/commit/70d65d248247fadef0e6960c522ab5b94a4f28be
 
-# Week 10-20
+
