@@ -1,5 +1,5 @@
 # Week 1-10
-### Structuur van de standups 
+# Structuur van de standups 
 
 - Hoe ver ben ik?
 - Wat ga ik deze week doen?
